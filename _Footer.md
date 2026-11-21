@@ -1,0 +1,1 @@
+MIT licensed · [Repository](https://github.com/mattscott/quadremesh) · [Issues](https://github.com/mattscott/quadremesh/issues) · [Security](https://github.com/mattscott/quadremesh/blob/main/SECURITY.md)
